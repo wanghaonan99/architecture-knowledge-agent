@@ -39,25 +39,37 @@ def health_check():
 @app.post("/ask")
 def ask_question(request: QuestionRequest):
 
+    # 1. 检查问题是否为空
     if not request.question.strip():
         return {
             "question": request.question,
-            "answer": "请输入一个建筑专业问题。"
+            "answer": "请输入一个建筑专业问题。",
+            "sources": []
         }
 
-    context = retrieve_knowledge(request.question)
-    if not context:
-        return {
-        "question": request.question,
-        "answer": "当前知识库中暂未找到与该问题直接相关的资料。"
-    }
+    # 2. 从知识库检索相关知识
+    context = retrieve_knowledge(
+        request.question
+    )
 
+    # 3. 如果没有找到相关知识
+    if not context:
+
+        return {
+            "question": request.question,
+            "answer": "当前知识库中暂未找到与该问题直接相关的资料。",
+            "sources": []
+        }
+
+    # 4. 将问题和检索到的知识交给 DeepSeek
     answer = ask_deepseek(
         request.question,
         context
     )
 
+    # 5. 返回最终结果
     return {
         "question": request.question,
-        "answer": answer
+        "answer": answer,
+        "context": context
     }

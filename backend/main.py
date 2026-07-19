@@ -1,8 +1,21 @@
 from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
+
+from llm_service import ask_deepseek
+
 
 app = FastAPI()
 
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "http://localhost:5173",
+    ],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 class QuestionRequest(BaseModel):
     question: str
@@ -10,17 +23,30 @@ class QuestionRequest(BaseModel):
 
 @app.get("/")
 def read_root():
-    return {"message": "Architectture Knowledge Agent is running!"}
+    return {
+        "message": "Architecture Knowledge Agent is running!"
+    }
 
 
 @app.get("/health")
 def health_check():
-    return {"status": "ok"}
+    return {
+        "status": "ok"
+    }
+
 
 @app.post("/ask")
 def ask_question(request: QuestionRequest):
-    return {    
+
+    if not request.question.strip():
+        return {
+            "question": request.question,
+            "answer": "请输入一个建筑专业问题。"
+        }
+
+    answer = ask_deepseek(request.question)
+
+    return {
         "question": request.question,
-        "answer": "这是一个测试回答。真正的AI回答将在下一步接入。"
+        "answer": answer
     }
-    

@@ -81,3 +81,17 @@ button:hover {
   white-space: pre-wrap;
   line-height: 1.8;
 }
+
+.button-group {
+  display: flex;
+  gap: 12px;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+button[type="button"] {
+  background: #777;
+}

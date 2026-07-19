@@ -141,8 +141,15 @@ def retrieve_knowledge(
 
     return "\n\n".join(
 
-        item["text"]
+    f"""【知识片段】
+{item["text"]}
 
-        for item in top_chunks
+【来源】
+{item["source"]}
 
-    )
+【相关度】
+{item["similarity"]:.3f}"""
+
+    for item in top_chunks
+
+)

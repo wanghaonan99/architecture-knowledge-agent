@@ -2,96 +2,231 @@
   box-sizing: border-box;
 }
 
+
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
+
+  font-family:
+    Arial,
+    "Microsoft YaHei",
+    sans-serif;
+
   background: #f5f5f5;
+
   color: #222;
 }
+
 
 .app {
   min-height: 100vh;
 }
 
+
 .header {
-  padding: 48px 20px 32px;
+  padding: 32px 20px;
+
   text-align: center;
-  background: white;
+
+  background: #ffffff;
+
   border-bottom: 1px solid #e5e5e5;
 }
 
+
 .header h1 {
-  margin: 0 0 12px;
-  font-size: 32px;
+  margin: 0;
+
+  font-size: 28px;
 }
+
 
 .header p {
-  margin: 0;
+  margin-top: 8px;
+
   color: #666;
-  font-size: 16px;
 }
 
-.main-content {
+
+.main {
   width: 90%;
-  max-width: 800px;
+
+  max-width: 900px;
+
   margin: 40px auto;
 }
 
-.question-section,
-.answer-section {
+
+.search-section {
+  background: #ffffff;
+
   padding: 28px;
-  margin-bottom: 24px;
-  background: white;
+
   border-radius: 12px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+
+  box-shadow:
+    0 2px 8px
+    rgba(0, 0, 0, 0.05);
 }
 
-h2 {
+
+.search-section h2 {
   margin-top: 0;
 }
 
+
 textarea {
   width: 100%;
+
   padding: 14px;
-  border: 1px solid #ccc;
-  border-radius: 8px;
+
   font-size: 16px;
+
   resize: vertical;
+
+  border: 1px solid #ccc;
+
+  border-radius: 8px;
+
+  font-family: inherit;
 }
+
+
+textarea:focus {
+  outline: none;
+
+  border-color: #555;
+}
+
 
 button {
-  margin-top: 16px;
+  margin-top: 14px;
+
   padding: 12px 24px;
-  border: none;
-  border-radius: 8px;
-  background: #222;
-  color: white;
+
   font-size: 16px;
-  cursor: pointer;
-}
 
-button:hover {
-  opacity: 0.85;
-}
+  border: none;
 
-.answer-content {
-  padding: 20px;
-  background: #f8f8f8;
   border-radius: 8px;
-  white-space: pre-wrap;
-  line-height: 1.8;
+
+  cursor: pointer;
+
+  background: #222;
+
+  color: #ffffff;
 }
 
-.button-group {
-  display: flex;
-  gap: 12px;
-}
 
 button:disabled {
   opacity: 0.6;
+
   cursor: not-allowed;
 }
 
-button[type="button"] {
-  background: #777;
+
+/* 示例问题区域 */
+
+.examples {
+  margin-top: 20px;
+}
+
+
+.examples p {
+  color: #666;
+}
+
+
+.example-button {
+  margin-top: 0;
+
+  margin-right: 8px;
+
+  padding: 8px 14px;
+
+  background: #ffffff;
+
+  color: #333;
+
+  border: 1px solid #ccc;
+}
+
+
+.example-button:hover {
+  background: #f0f0f0;
+}
+
+
+/* AI回答和参考资料 */
+
+.answer-section,
+.source-section {
+  margin-top: 28px;
+}
+
+
+.answer-card,
+.source-card {
+  background: #ffffff;
+
+  padding: 24px;
+
+  border-radius: 12px;
+
+  box-shadow:
+    0 2px 8px
+    rgba(0, 0, 0, 0.05);
+}
+
+
+/* Markdown文本 */
+
+.answer-card p {
+  line-height: 1.8;
+}
+
+
+.answer-card h1,
+.answer-card h2,
+.answer-card h3 {
+  margin-top: 1.2em;
+
+  margin-bottom: 0.6em;
+}
+
+
+.answer-card ul,
+.answer-card ol {
+  padding-left: 24px;
+
+  line-height: 1.8;
+}
+
+
+.answer-card li {
+  margin-bottom: 6px;
+}
+
+
+.answer-card strong {
+  font-weight: 700;
+}
+
+
+/* 参考资料 */
+
+.source-card {
+  background: #fafafa;
+
+  border: 1px solid #e5e5e5;
+}
+
+
+.source-card pre {
+  white-space: pre-wrap;
+
+  word-wrap: break-word;
+
+  line-height: 1.7;
+
+  font-family: inherit;
 }

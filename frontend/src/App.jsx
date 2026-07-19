@@ -1,83 +1,299 @@
-import { useState } from "react";
-import ReactMarkdown from "react-markdown";
-import "./App.css";
+import { useState } from "react"
+import ReactMarkdown from "react-markdown"
+import "./App.css"
+
 
 function App() {
-  const [question, setQuestion] = useState("");
-  const [answer, setAnswer] = useState("");
 
-async function handleSubmit(event) {
-  event.preventDefault();
+  const [question, setQuestion] = useState("")
 
-  console.log("开始提交问题：", question);
+  const [answer, setAnswer] = useState("")
 
-  if (!question.trim()) {
-    setAnswer("请输入一个建筑专业问题。");
-    return;
+  const [context, setContext] = useState("")
+
+  const [loading, setLoading] = useState(false)
+
+
+  async function handleAsk() {
+
+    if (!question.trim()) {
+
+      return
+
+    }
+
+
+    setLoading(true)
+
+    setAnswer("")
+
+    setContext("")
+
+
+    try {
+
+      const response = await fetch(
+
+        "http://127.0.0.1:8000/ask",
+
+        {
+
+          method: "POST",
+
+          headers: {
+
+            "Content-Type":
+              "application/json"
+
+          },
+
+          body: JSON.stringify({
+
+            question: question
+
+          })
+
+        }
+
+      )
+
+
+      const data = await response.json()
+
+
+      setAnswer(data.answer)
+
+      setContext(data.context || "")
+
+
+    } catch (error) {
+
+      console.error(error)
+
+      setAnswer(
+        "无法连接到后端服务器，请确认 FastAPI 正在运行。"
+      )
+
+    }
+
+
+    setLoading(false)
+
   }
 
-  setAnswer("正在思考中...");
-
-  try {
-    const response = await fetch("http://127.0.0.1:8000/ask", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify({
-        question: question,
-      }),
-    });
-
-    const data = await response.json();
-
-    setAnswer(data.answer);
-  } catch (error) {
-    console.error("请求失败：", error);
-
-    setAnswer("无法连接到 AI 服务，请确认后端服务正在运行。");
-  }
-}
 
   return (
+
     <div className="app">
+
       <header className="header">
-        <h1>Architecture Knowledge Agent</h1>
-        <p>建筑专业知识解释器</p>
+
+        <h1>
+          Architecture Knowledge Agent
+        </h1>
+
+        <p>
+          建筑专业知识解释器
+        </p>
+
       </header>
 
-      <main className="main-content">
-        <section className="question-section">
-          <h2>你想了解什么建筑知识？</h2>
 
-          <form onSubmit={handleSubmit}>
+      <main className="main">
+
+        <section className="search-section">
+
+          <h2>
+            你想了解什么建筑知识？
+          </h2>
+
+
+          <div className="input-area">
+
             <textarea
+
               value={question}
-              onChange={(event) => setQuestion(event.target.value)}
+
+              onChange={
+
+                (event) =>
+
+                  setQuestion(
+                    event.target.value
+                  )
+
+              }
+
+              onKeyDown={
+
+                (event) => {
+
+                  if (
+
+                    event.key === "Enter" &&
+
+                    !event.shiftKey
+
+                  ) {
+
+                    event.preventDefault()
+
+                    handleAsk()
+
+                  }
+
+                }
+
+              }
+
               placeholder="例如：什么是斗拱？"
-              rows="5"
+
+              rows="4"
+
             />
 
-            <button type="submit">
-              开始解释
+
+            <button
+
+              onClick={handleAsk}
+
+              disabled={loading}
+
+            >
+
+              {loading
+
+                ? "正在思考..."
+
+                : "开始解释"}
+
             </button>
-          </form>
+
+
+            <div className="examples">
+
+              <p>
+                你也可以试试：
+              </p>
+
+
+              <button
+
+                className="example-button"
+
+                onClick={() =>
+
+                  setQuestion(
+                    "什么是斗拱？"
+                  )
+
+                }
+
+              >
+
+                什么是斗拱？
+
+              </button>
+
+
+              <button
+
+                className="example-button"
+
+                onClick={() =>
+
+                  setQuestion(
+                    "什么是抬梁式？"
+                  )
+
+                }
+
+              >
+
+                什么是抬梁式？
+
+              </button>
+
+
+              <button
+
+                className="example-button"
+
+                onClick={() =>
+
+                  setQuestion(
+                    "什么是四合院？"
+                  )
+
+                }
+
+              >
+
+                什么是四合院？
+
+              </button>
+
+            </div>
+
+          </div>
+
         </section>
 
-        {answer && (
-          <section className="answer-section">
-            <h2>AI回答</h2>
 
-            <div className="answer-content">
+        {answer && (
+
+          <section className="answer-section">
+
+            <h2>
+              AI 解释
+            </h2>
+
+
+            <div className="answer-card">
+
               <ReactMarkdown>
+
                 {answer}
+
               </ReactMarkdown>
+
             </div>
+
           </section>
+
         )}
+
+
+        {context && (
+
+          <section className="source-section">
+
+            <h2>
+              参考资料
+            </h2>
+
+
+            <div className="source-card">
+
+              <pre>
+
+                {context}
+
+              </pre>
+
+            </div>
+
+          </section>
+
+        )}
+
       </main>
+
     </div>
-  );
+
+  )
+
 }
 
-export default App;
+
+export default App

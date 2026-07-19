@@ -13,7 +13,7 @@ client = OpenAI(
 )
 
 
-def ask_deepseek(question: str) -> str:
+def ask_deepseek(question: str, context: str) -> str:
     try:
         response = client.chat.completions.create(
             model="deepseek-v4-flash",
@@ -22,10 +22,16 @@ def ask_deepseek(question: str) -> str:
                     "role": "system",
                     "content": SYSTEM_PROMPT
                 },
-                {
-                    "role": "user",
-                    "content": question
-                }
+{
+    "role": "user",
+    "content": f"""
+【参考资料】
+{context}
+
+【用户问题】
+{question}
+"""
+}
             ],
             stream=False
         )

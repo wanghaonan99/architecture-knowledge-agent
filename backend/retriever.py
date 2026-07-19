@@ -1,51 +1,15 @@
 from pathlib import Path
+import json
 import math
 
 from embedding_service import get_embedding
 
 
-KNOWLEDGE_DIR = Path(__file__).parent / "knowledge"
-
-
-KNOWLEDGE_INDEX = {
-    "斗拱": ["dougong.txt"],
-    "斗栱": ["dougong.txt"],
-    "营造法式": ["yingzaofashi.txt"],
-}
-
-
-def load_document(file_name: str) -> str:
-
-    file_path = KNOWLEDGE_DIR / file_name
-
-    if not file_path.exists():
-
-        return ""
-
-    return file_path.read_text(
-        encoding="utf-8"
-    )
-
-
-def split_into_chunks(
-    text: str
-) -> list[str]:
-
-    chunks = text.split("\n\n")
-
-    cleaned_chunks = []
-
-    for chunk in chunks:
-
-        chunk = chunk.strip()
-
-        if chunk:
-
-            cleaned_chunks.append(
-                chunk
-            )
-
-    return cleaned_chunks
+EMBEDDINGS_FILE = (
+    Path(__file__).parent
+    / "embeddings"
+    / "knowledge_embeddings.json"
+)
 
 
 def cosine_similarity(
@@ -57,8 +21,7 @@ def cosine_similarity(
 
         a * b
 
-        for a, b
-        in zip(
+        for a, b in zip(
             vector_a,
             vector_b
         )
@@ -68,11 +31,8 @@ def cosine_similarity(
     norm_a = math.sqrt(
 
         sum(
-
             a * a
-
             for a in vector_a
-
         )
 
     )
@@ -80,11 +40,8 @@ def cosine_similarity(
     norm_b = math.sqrt(
 
         sum(
-
             b * b
-
             for b in vector_b
-
         )
 
     )
@@ -100,43 +57,38 @@ def cosine_similarity(
     )
 
 
+def load_embeddings():
+
+    if not EMBEDDINGS_FILE.exists():
+
+        return []
+
+    with open(
+
+        EMBEDDINGS_FILE,
+
+        "r",
+
+        encoding="utf-8"
+
+    ) as file:
+
+        return json.load(file)
+
+
 def retrieve_knowledge(
+
     question: str,
+
     top_k: int = 3,
+
     similarity_threshold: float = 0.65
+
 ) -> str:
 
-    """
-    使用 Embedding 进行语义检索。
-    """
+    knowledge_items = load_embeddings()
 
-    all_chunks = []
-
-    for file_name in set(
-
-        file_name
-
-        for file_names
-        in KNOWLEDGE_INDEX.values()
-
-        for file_name
-        in file_names
-
-    ):
-
-        document = load_document(
-            file_name
-        )
-
-        chunks = split_into_chunks(
-            document
-        )
-
-        all_chunks.extend(
-            chunks
-        )
-
-    if not all_chunks:
+    if not knowledge_items:
 
         return ""
 
@@ -146,33 +98,30 @@ def retrieve_knowledge(
 
     scored_chunks = []
 
-    for chunk in all_chunks:
-
-        chunk_embedding = get_embedding(
-            chunk
-        )
+    for item in knowledge_items:
 
         similarity = cosine_similarity(
 
             question_embedding,
 
-            chunk_embedding
+            item["embedding"]
 
         )
 
-        scored_chunks.append(
+        scored_chunks.append({
 
-            (
+            "similarity": similarity,
 
-                similarity,
+            "text": item["text"],
 
-                chunk
+            "source": item["source"]
 
-            )
-
-        )
+        })
 
     scored_chunks.sort(
+
+        key=lambda item:
+        item["similarity"],
 
         reverse=True
 
@@ -180,28 +129,20 @@ def retrieve_knowledge(
 
     top_chunks = [
 
-    (
+        item
 
-        similarity,
+        for item
+        in scored_chunks[:top_k]
 
-        chunk
+        if item["similarity"]
+        >= similarity_threshold
 
-    )
-
-    for similarity, chunk
-    in scored_chunks[
-        :top_k
     ]
-
-    if similarity >= similarity_threshold
-
-]
 
     return "\n\n".join(
 
-        chunk
+        item["text"]
 
-        for similarity, chunk
-        in top_chunks
+        for item in top_chunks
 
     )

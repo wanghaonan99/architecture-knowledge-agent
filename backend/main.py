@@ -12,7 +12,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
-        "http://architecture-knowledge-agent.vercel.app"
+        "https://architecture-knowledge-agent.vercel.app"
     ],
     allow_credentials=True,
     allow_methods=["*"],

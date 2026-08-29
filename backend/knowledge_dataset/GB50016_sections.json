@@ -1,0 +1,425 @@
+[
+  {
+    "id": "section_2.1",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "2.1 术 语",
+    "number": "2.1",
+    "chapter": "第2章 术语、符号",
+    "page": 22
+  },
+  {
+    "id": "section_2.2",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "2.2 符号",
+    "number": "2.2",
+    "chapter": "第2章 术语、符号",
+    "page": 24
+  },
+  {
+    "id": "section_3.1",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "3.1 火灾危险性分类",
+    "number": "3.1",
+    "chapter": "第3章 厂房和仓库",
+    "page": 26
+  },
+  {
+    "id": "section_3.2",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "3.2 厂房和仓库的耐火等级",
+    "number": "3.2",
+    "chapter": "第3章 厂房和仓库",
+    "page": 29
+  },
+  {
+    "id": "section_3.3",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "3.3 厂房和仓库的层数、面积和平面布置",
+    "number": "3.3",
+    "chapter": "第3章 厂房和仓库",
+    "page": 33
+  },
+  {
+    "id": "section_3.4",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "3.4 厂房的防火间距",
+    "number": "3.4",
+    "chapter": "第3章 厂房和仓库",
+    "page": 40
+  },
+  {
+    "id": "section_3.5",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "3.5 仓库的防火间距",
+    "number": "3.5",
+    "chapter": "第3章 厂房和仓库",
+    "page": 46
+  },
+  {
+    "id": "section_3.6",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "3.6 厂房和仓库的防爆",
+    "number": "3.6",
+    "chapter": "第3章 厂房和仓库",
+    "page": 50
+  },
+  {
+    "id": "section_3.7",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "3.7 厂房的安全疏散",
+    "number": "3.7",
+    "chapter": "第3章 厂房和仓库",
+    "page": 53
+  },
+  {
+    "id": "section_3.8",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "3.8 仓库的安全疏散",
+    "number": "3.8",
+    "chapter": "第3章 厂房和仓库",
+    "page": 55
+  },
+  {
+    "id": "section_4.1",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "4.1 一般规定",
+    "number": "4.1",
+    "chapter": "第4章 甲、乙、丙类液体、气体储罐(区)和可燃材料堆场",
+    "page": 57
+  },
+  {
+    "id": "section_4.2",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "4.2 甲、乙、丙类液体储罐(区)的防火间距",
+    "number": "4.2",
+    "chapter": "第4章 甲、乙、丙类液体、气体储罐(区)和可燃材料堆场",
+    "page": 57
+  },
+  {
+    "id": "section_4.3",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "4.3 可燃、助燃气体储罐(区)的防火间距",
+    "number": "4.3",
+    "chapter": "第4章 甲、乙、丙类液体、气体储罐(区)和可燃材料堆场",
+    "page": 62
+  },
+  {
+    "id": "section_4.4",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "4.4 液化石油气储罐(区)的防火间距",
+    "number": "4.4",
+    "chapter": "第4章 甲、乙、丙类液体、气体储罐(区)和可燃材料堆场",
+    "page": 69
+  },
+  {
+    "id": "section_4.5",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "4.5 可燃材料堆场的防火间距",
+    "number": "4.5",
+    "chapter": "第4章 甲、乙、丙类液体、气体储罐(区)和可燃材料堆场",
+    "page": 73
+  },
+  {
+    "id": "section_5.1",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "5.1 建筑分类和耐火等级",
+    "number": "5.1",
+    "chapter": "第5章 民用建筑",
+    "page": 76
+  },
+  {
+    "id": "section_5.2",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "5.2 总平面布局",
+    "number": "5.2",
+    "chapter": "第5章 民用建筑",
+    "page": 80
+  },
+  {
+    "id": "section_5.3",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "5.3 防火分区和层数",
+    "number": "5.3",
+    "chapter": "第5章 民用建筑",
+    "page": 82
+  },
+  {
+    "id": "section_5.4",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "5.4 平面布置",
+    "number": "5.4",
+    "chapter": "第5章 民用建筑",
+    "page": 86
+  },
+  {
+    "id": "section_5.5",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "5.5 安全疏散和避难",
+    "number": "5.5",
+    "chapter": "第5章 民用建筑",
+    "page": 94
+  },
+  {
+    "id": "section_6.1",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "6.1 防火墙",
+    "number": "6.1",
+    "chapter": "第6章 建筑构造",
+    "page": 108
+  },
+  {
+    "id": "section_6.2",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "6.2 建筑构件和管道井",
+    "number": "6.2",
+    "chapter": "第6章 建筑构造",
+    "page": 109
+  },
+  {
+    "id": "section_6.3",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "6.3 屋顶、闷顶和建筑缝隙",
+    "number": "6.3",
+    "chapter": "第6章 建筑构造",
+    "page": 112
+  },
+  {
+    "id": "section_6.4",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "6.4 疏散楼梯间和疏散楼梯等",
+    "number": "6.4",
+    "chapter": "第6章 建筑构造",
+    "page": 113
+  },
+  {
+    "id": "section_6.5",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "6.5 防火门、窗和防火卷帘",
+    "number": "6.5",
+    "chapter": "第6章 建筑构造",
+    "page": 118
+  },
+  {
+    "id": "section_6.6",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "6.6 天桥、栈桥和管沟",
+    "number": "6.6",
+    "chapter": "第6章 建筑构造",
+    "page": 120
+  },
+  {
+    "id": "section_6.7",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "6.7 建筑保温和外墙装饰",
+    "number": "6.7",
+    "chapter": "第6章 建筑构造",
+    "page": 120
+  },
+  {
+    "id": "section_7.1",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "7.1 消防车道",
+    "number": "7.1",
+    "chapter": "第7章 灭火救援设施",
+    "page": 124
+  },
+  {
+    "id": "section_7.2",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "7.2 救援场地和入口",
+    "number": "7.2",
+    "chapter": "第7章 灭火救援设施",
+    "page": 126
+  },
+  {
+    "id": "section_7.3",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "7.3 消防电梯",
+    "number": "7.3",
+    "chapter": "第7章 灭火救援设施",
+    "page": 127
+  },
+  {
+    "id": "section_7.4",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "7.4 直升机停机坪",
+    "number": "7.4",
+    "chapter": "第7章 灭火救援设施",
+    "page": 129
+  },
+  {
+    "id": "section_8.1",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "8.1 一般规定",
+    "number": "8.1",
+    "chapter": "第8章 消防设施的设置",
+    "page": 130
+  },
+  {
+    "id": "section_8.2",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "8.2 室内消火栓系统",
+    "number": "8.2",
+    "chapter": "第8章 消防设施的设置",
+    "page": 132
+  },
+  {
+    "id": "section_8.3",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "8.3 自动灭火系统",
+    "number": "8.3",
+    "chapter": "第8章 消防设施的设置",
+    "page": 133
+  },
+  {
+    "id": "section_8.4",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "8.4 火灾自动报警系统",
+    "number": "8.4",
+    "chapter": "第8章 消防设施的设置",
+    "page": 138
+  },
+  {
+    "id": "section_8.5",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "8.5 防烟和排烟设施",
+    "number": "8.5",
+    "chapter": "第8章 消防设施的设置",
+    "page": 140
+  },
+  {
+    "id": "section_9.1",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "9.1 一般规定",
+    "number": "9.1",
+    "chapter": "第9章 供暖、通风和空气调节",
+    "page": 142
+  },
+  {
+    "id": "section_9.2",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "9.2 供 暖",
+    "number": "9.2",
+    "chapter": "第9章 供暖、通风和空气调节",
+    "page": 142
+  },
+  {
+    "id": "section_9.3",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "9.3 通风和空气调节",
+    "number": "9.3",
+    "chapter": "第9章 供暖、通风和空气调节",
+    "page": 143
+  },
+  {
+    "id": "section_10.1",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "10.1 消防电源及其配电",
+    "number": "10.1",
+    "chapter": "第10章 电 气",
+    "page": 147
+  },
+  {
+    "id": "section_10.2",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "10.2 电力线路及电器装置",
+    "number": "10.2",
+    "chapter": "第10章 电 气",
+    "page": 149
+  },
+  {
+    "id": "section_10.3",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "10.3 消防应急照明和疏散指示标志",
+    "number": "10.3",
+    "chapter": "第10章 电 气",
+    "page": 150
+  },
+  {
+    "id": "section_12.1",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "12.1 一般规定",
+    "number": "12.1",
+    "chapter": "第12章 城市交通隧道",
+    "page": 159
+  },
+  {
+    "id": "section_12.2",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "12.2 消防给水和灭火设施",
+    "number": "12.2",
+    "chapter": "第12章 城市交通隧道",
+    "page": 161
+  },
+  {
+    "id": "section_12.3",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "12.3 通风和排烟系统",
+    "number": "12.3",
+    "chapter": "第12章 城市交通隧道",
+    "page": 163
+  },
+  {
+    "id": "section_12.4",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "12.4 火灾自动报警系统",
+    "number": "12.4",
+    "chapter": "第12章 城市交通隧道",
+    "page": 164
+  },
+  {
+    "id": "section_12.5",
+    "standard": "GB50016-2014",
+    "edition": "2018年版",
+    "name": "12.5 供电及其他",
+    "number": "12.5",
+    "chapter": "第12章 城市交通隧道",
+    "page": 164
+  }
+]

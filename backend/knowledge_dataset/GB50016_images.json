@@ -1,0 +1,309 @@
+{
+  "standard": "GB50016-2014",
+  "edition": "2018年版",
+  "document": "建筑设计防火规范 GB 50016-2014（2018年版）",
+  "images_base": "images",
+  "figures": [
+    {
+      "id": "figure_1",
+      "number": "图1",
+      "caption": "图1 有室外设备时的防火间距",
+      "file": "images/0235f89e1341ff97c0b159a8a0098fa403e439fc07470d94ca0a179c68176164.jpg",
+      "page": 227,
+      "bbox": [
+        220,
+        232,
+        744,
+        362
+      ],
+      "kind": "image",
+      "linked_articles": [
+        "article_3.4.6_2",
+        "article_3.4.6"
+      ],
+      "chapter": "第3章 厂房和仓库",
+      "section": "3.4 厂房的防火间距"
+    },
+    {
+      "id": "figure_2",
+      "number": "图2",
+      "caption": "图2 油罐面 4m 范围外墙设防火墙示意图",
+      "file": "images/e9c023e3163c935b9e6f7b719b662c46bbd333e3f7049b2095ed31cb1bbaa292.jpg",
+      "page": 227,
+      "bbox": [
+        152,
+        618,
+        812,
+        875
+      ],
+      "kind": "image",
+      "linked_articles": [
+        "article_3.4.6_2",
+        "article_3.4.6"
+      ],
+      "chapter": "第3章 厂房和仓库",
+      "section": "3.4 厂房的防火间距"
+    },
+    {
+      "id": "figure_3",
+      "number": "图3",
+      "caption": "图 3 山形厂房",
+      "file": "images/ec0f2d489e4b8154a4e7c36838617caa68e100ef9b107d3f0c536a0a00f3ccf9.jpg",
+      "page": 228,
+      "bbox": [
+        298,
+        250,
+        722,
+        459
+      ],
+      "kind": "image",
+      "linked_articles": [
+        "article_3.4.7_2",
+        "article_3.4.7"
+      ],
+      "chapter": "第3章 厂房和仓库",
+      "section": "3.4 厂房的防火间距"
+    },
+    {
+      "id": "figure_4",
+      "number": "图4",
+      "caption": "图4 成组厂房布置示意图",
+      "file": "images/5d5bc296054a3ca9faeaaaed07317dea5824b59337cd1cc7d9b47db2edf4ba78.jpg",
+      "page": 229,
+      "bbox": [
+        135,
+        118,
+        831,
+        343
+      ],
+      "kind": "image",
+      "linked_articles": [
+        "article_3.4.8_2",
+        "article_3.4.8"
+      ],
+      "chapter": "第3章 厂房和仓库",
+      "section": "3.4 厂房的防火间距"
+    },
+    {
+      "id": "figure_5",
+      "number": "图5",
+      "caption": "图5 扩大封闭楼梯间示意图",
+      "file": "images/6acd5b08d3af8e704150ed237a58755402a10522fe7cb364c7c269a5a37b7c11.jpg",
+      "page": 300,
+      "bbox": [
+        296,
+        96,
+        739,
+        483
+      ],
+      "kind": "image",
+      "linked_articles": [
+        "article_5.5.13_3",
+        "article_5.5.13"
+      ],
+      "chapter": "第5章 民用建筑",
+      "section": "5.5 安全疏散和避难"
+    },
+    {
+      "id": "figure_6",
+      "number": "图6",
+      "caption": "图6 席位区示意图",
+      "file": "images/f7fe0786e6d47be2adcf4acb010605fab1464b3be6fa98faf55a0fffbfe17ecd.jpg",
+      "page": 304,
+      "bbox": [
+        211,
+        79,
+        809,
+        223
+      ],
+      "kind": "image",
+      "linked_articles": [
+        "article_5.5.16_2",
+        "article_5.5.16"
+      ],
+      "chapter": "第5章 民用建筑",
+      "section": "5.5 安全疏散和避难"
+    },
+    {
+      "id": "figure_7",
+      "number": "图7",
+      "caption": "图7 变形缝构造示意图",
+      "file": "images/7e992a53f97ac8a4f6e588c3c6ce24aeb1fae12b4f236562e546b9c847d68eaf.jpg",
+      "page": 332,
+      "bbox": [
+        95,
+        115,
+        910,
+        524
+      ],
+      "kind": "image",
+      "linked_articles": [
+        "article_6.3.4_2",
+        "article_6.3.4"
+      ],
+      "chapter": "第6章 建筑构造",
+      "section": "6.3 屋顶、闷顶和建筑缝隙"
+    },
+    {
+      "id": "figure_8",
+      "number": "图8",
+      "caption": "图8 排气管防止回流示意图",
+      "file": "images/0f33ac8fefadae1048808d2ec9cf45d65bed06883990c4aa557739f9d1bb072c.jpg",
+      "page": 382,
+      "bbox": [
+        182,
+        81,
+        869,
+        496
+      ],
+      "kind": "image",
+      "linked_articles": [
+        "article_9.3.1_2",
+        "article_9.3.1"
+      ],
+      "chapter": "第9章 供暖、通风和空气调节",
+      "section": "9.3 通风和空气调节"
+    },
+    {
+      "id": "figure_9",
+      "number": "图9",
+      "caption": "图9 变形缝处的防火阀",
+      "file": "images/01fb8a1e91edd8708d9ae7aa44b3a450ef70902decae9f217179d3f8f33d1d54.jpg",
+      "page": 385,
+      "bbox": [
+        149,
+        568,
+        834,
+        795
+      ],
+      "kind": "image",
+      "linked_articles": [
+        "article_9.3.11_2",
+        "article_9.3.11"
+      ],
+      "chapter": "第9章 供暖、通风和空气调节",
+      "section": "9.3 通风和空气调节"
+    },
+    {
+      "id": "figure_10",
+      "number": "图10",
+      "caption": "图10 防火阀检修口设置示意图",
+      "file": "images/66c8d3bca059ba5fc49bcb50d737c6b7192768e1d5c233b2a648fac22b9a29b3.jpg",
+      "page": 387,
+      "bbox": [
+        152,
+        542,
+        839,
+        758
+      ],
+      "kind": "image",
+      "linked_articles": [
+        "article_9.3.13_2",
+        "article_9.3.13"
+      ],
+      "chapter": "第9章 供暖、通风和空气调节",
+      "section": "9.3 通风和空气调节"
+    },
+    {
+      "id": "figure_11",
+      "number": null,
+      "caption": "负荷不分组设计方案（二）",
+      "file": "images/1f6a5b8783d87d178ee218374eafa30481ceb3f6ee34e87f43a2e11619c861b5.jpg",
+      "page": 393,
+      "bbox": [
+        122,
+        243,
+        880,
+        862
+      ],
+      "kind": "image",
+      "linked_articles": [
+        "article_10.1.6_2",
+        "article_10.1.6"
+      ],
+      "chapter": "第10章 电 气",
+      "section": "10.1 消防电源及其配电"
+    },
+    {
+      "id": "figure_12",
+      "number": null,
+      "caption": "负荷分组设计方案（一）",
+      "file": "images/c9691d05f96711ebc0e82f3c95eaf7e76ace87d7b99338cc777bce2e5460a87e.jpg",
+      "page": 394,
+      "bbox": [
+        138,
+        139,
+        834,
+        381
+      ],
+      "kind": "image",
+      "linked_articles": [
+        "article_10.1.6_2",
+        "article_10.1.6"
+      ],
+      "chapter": "第10章 电 气",
+      "section": "10.1 消防电源及其配电"
+    },
+    {
+      "id": "figure_13",
+      "number": "图11",
+      "caption": "负荷分组设计方案（二） 图11 消防用电设备电源在变压器低压出线端设置单独主断路器示意",
+      "file": "images/eaac721f4bd978e384fab66121b80d0501e42938af248049826f3492c855c708.jpg",
+      "page": 394,
+      "bbox": [
+        119,
+        503,
+        869,
+        765
+      ],
+      "kind": "image",
+      "linked_articles": [
+        "article_10.1.6_2",
+        "article_10.1.6"
+      ],
+      "chapter": "第10章 电 气",
+      "section": "10.1 消防电源及其配电"
+    },
+    {
+      "id": "figure_14",
+      "number": "图12",
+      "caption": "图12 柴油发电机作为消防设备的备用电源的配电系统分组方案",
+      "file": "images/1ab15075827187e5d3d02172219225a8ffe4c332b9ac5bd22b146166d5bcc7a9.jpg",
+      "page": 395,
+      "bbox": [
+        97,
+        89,
+        904,
+        420
+      ],
+      "kind": "image",
+      "linked_articles": [
+        "article_10.1.6_2",
+        "article_10.1.6"
+      ],
+      "chapter": "第10章 电 气",
+      "section": "10.1 消防电源及其配电"
+    },
+    {
+      "id": "figure_15",
+      "number": "图13",
+      "caption": "图13 车行横通道的断面建筑限界(cm)",
+      "file": "images/2355fbb8272285bf3f444d7aa4f06309f9893f2811eb4b91c3019286baecda7a.jpg",
+      "page": 416,
+      "bbox": [
+        339,
+        574,
+        660,
+        819
+      ],
+      "kind": "chart",
+      "linked_articles": [
+        "article_12.1.6_2",
+        "article_12.1.6"
+      ],
+      "chapter": "第12章 城市交通隧道",
+      "section": "12.1 一般规定"
+    }
+  ],
+  "table_images_count": 116
+}

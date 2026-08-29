@@ -12,9 +12,20 @@ from retriever import retrieve_knowledge
 app = FastAPI()
 
 # 规范配图静态目录（sources[].images[].file / [].image 形如 images/xxx.jpg）
-IMAGES_DIR = (
+# 优先 backend/static_images/（入库，部署环境可用），否则回退本地 mineru_test 输出
+STATIC_IMAGES_DIR = (
+    Path(__file__).resolve().parent / "static_images"
+)
+
+LOCAL_IMAGES_DIR = (
     Path(__file__).resolve().parent.parent
     / "mineru_test" / "output_full" / "GB50016" / "auto" / "images"
+)
+
+IMAGES_DIR = (
+    STATIC_IMAGES_DIR
+    if STATIC_IMAGES_DIR.exists()
+    else LOCAL_IMAGES_DIR
 )
 
 if IMAGES_DIR.exists():

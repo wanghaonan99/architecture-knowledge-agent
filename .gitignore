@@ -20,9 +20,8 @@ dist/
 # 日志
 *.log
 
-# 数据源与生成物（可重新生成，不入库）
+# 数据源与生成物（不入库，可重新生成）
 mineru_test/
-backend/knowledge_dataset/
-backend/embeddings/
 backend/knowledge/regulations/
+backend/embeddings/embedding_cache.json
 backend/evaluation/result.json

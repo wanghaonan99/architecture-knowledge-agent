@@ -139,10 +139,17 @@ architecture-knowledge-agent-RAG/
 
 ```text
 mineru_test/                        # MinerU 解析输出（含 PDF，约 107MB）
-backend/knowledge_dataset/          # 结构化数据集（2.5MB，build_knowledge_dataset.py 生成）
-backend/embeddings/                 # 向量索引 + 缓存（13MB，build_embeddings.py 生成）
+backend/embeddings/embedding_cache.json  # 向量缓存（可重建）
 backend/evaluation/result.json      # 评估结果（evaluate.py 生成）
 backend/knowledge/regulations/      # 规范 PDF 副本
+```
+
+已入库的部署必需数据（clone 后开箱即用）：
+
+```text
+backend/knowledge_dataset/          # 结构化数据集（2.5MB）
+backend/embeddings/GB50016_embeddings.json  # 默认 512 维向量索引（7.2MB）
+backend/static_images/              # 配图 122 张（8.8MB，/images 静态路由优先读取）
 ```
 
 其中 `backend/knowledge_dataset/` 的结构为：
@@ -419,6 +426,16 @@ python build_embeddings.py GB50067
 - 建议为该规范补充评估集（`evaluation/{规范}_eval_questions.json`，复用 `evaluate.py` 需按文件命名调整）
 
 注意：`build_knowledge_dataset.py` 当前按 GB50016 的文档结构（章节/条文/表格识别规则）编写，接入其他规范时若排版差异较大，需适配其中的标题/条文识别正则。
+
+## 部署
+
+数据（数据集/索引/配图）已随仓库提交，部署环境 clone 后开箱即用，无需在服务器上构建数据。
+
+- **后端**（Render 等）：启动命令 `uvicorn main:app --host 0.0.0.0 --port $PORT`；安装 `requirements.txt`（已精简为运行时依赖，不含 MinerU 的 paddle 等重依赖）
+- **环境变量**（部署平台控制台配置，不入 git）：`DEEPSEEK_API_KEY`、`ZHIPUAI_API_KEY`
+- **前端**（Vercel 等）：环境变量 `VITE_API_BASE` 指向后端地址（如 `https://xxx.onrender.com`）；`npm run build` 产物为 `frontend/dist`
+- 平台开启"监听 GitHub push 自动部署"后，push 即自动更新，无需手动操作
+- 配图静态路由 `/images` 读取 `backend/static_images/`（已入库）；如需新增规范配图，将图片放入该目录
 
 ## 当前下一步
 

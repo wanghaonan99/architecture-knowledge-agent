@@ -1,10 +1,6 @@
+# 运行依赖（部署环境）
 fastapi
 uvicorn
 openai
 python-dotenv
 numpy
-pypdf
-pdf2image
-pypdfium2
-paddleocr
-paddlepaddle

@@ -1,0 +1,16 @@
+{
+  "standard": "GB50016-2014",
+  "edition": "2018年版",
+  "document": "建筑设计防火规范 GB 50016-2014（2018年版）",
+  "source_file": "D:\\architecture-knowledge-agent-RAG\\mineru_test\\output_full\\GB50016\\auto\\GB50016_content_list_v2.json",
+  "sections": 47,
+  "articles": 815,
+  "articles_text": 427,
+  "articles_explanation": 388,
+  "tables": 116,
+  "chunks": 931,
+  "article_chunks": 815,
+  "table_chunks": 116,
+  "articles_with_related_tables": 46,
+  "tables_with_html": 115
+}

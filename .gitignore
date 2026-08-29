@@ -16,3 +16,13 @@ venv/
 # Node
 node_modules/
 dist/
+
+# 日志
+*.log
+
+# 数据源与生成物（可重新生成，不入库）
+mineru_test/
+backend/knowledge_dataset/
+backend/embeddings/
+backend/knowledge/regulations/
+backend/evaluation/result.json

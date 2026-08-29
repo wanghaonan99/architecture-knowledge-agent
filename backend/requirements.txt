@@ -3,3 +3,8 @@ uvicorn
 openai
 python-dotenv
 numpy
+pypdf
+pdf2image
+pypdfium2
+paddleocr
+paddlepaddle
